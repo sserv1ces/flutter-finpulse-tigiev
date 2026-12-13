@@ -23,6 +23,3 @@ flutter run -d chrome
 flutter analyze
 flutter test test/finance_controller_test.dart
 ```
-
-## Запуск без установки Flutter (DartPad)
-Откройте `https://dartpad.dev`, скопируйте содержимое файла `dartpad_single_file.dart` и нажмите **Run**.

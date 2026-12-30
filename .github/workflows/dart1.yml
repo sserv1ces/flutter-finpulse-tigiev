@@ -56,6 +56,15 @@ jobs:
             echo "Тесты не найдены — шаг пропущен."
           fi
 
+      - name: Ensure web platform is configured
+        run: |
+          if [ ! -d "web" ]; then
+            echo "Папка web не найдена. Настраиваем проект для веба..."
+            flutter create . --platforms web
+          else
+            echo "Поддержка веба уже настроена."
+          fi
+
       - name: Build Web
         run: flutter build web --release
 
